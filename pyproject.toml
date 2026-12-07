@@ -74,7 +74,7 @@ azure = [
     # ...). <16 keeps the executor's typed call sites stable; the extra is
     # installed by the dev/CI typecheck envs so mypy --strict resolves — and
     # actually checks — osimflow/executors/azure_batch_executor.py.
-    "azure-batch>=15.1,<16",
+    "azure-batch>=15.1,<17",
     "azure-identity>=1.12",
 ]
 nomad = []  # stdlib-only HTTP; empty marker for requirements.txt documentation
